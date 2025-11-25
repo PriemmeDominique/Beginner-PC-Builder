@@ -1,0 +1,190 @@
+# Project Statement: Beginner PC Builder
+
+## Project Title
+**Beginner PC Builder** - An Interactive Web Application for Intelligent PC Hardware Recommendation
+
+## Problem Statement
+
+Building a personal computer from scratch is a daunting task for beginners due to:
+
+1. **Complexity of Hardware Knowledge**: Most first-time builders lack understanding of CPU architectures, GPU performance hierarchies, compatibility standards, and component interdependencies.
+
+2. **Overwhelming Choices**: The hardware market offers thousands of CPU and GPU combinations across various price points, brands, and performance levels, making informed decision-making difficult without expertise.
+
+3. **Budget Constraints**: Beginners struggle to optimally allocate limited budgets between CPU, GPU, and other components while maintaining performance balance.
+
+4. **Compatibility Concerns**: Hardware components must match specific technical specifications (socket types, power requirements, form factors), and incompatible selections can result in wasted money and failed builds.
+
+5. **Performance Bottlenecking**: Users often select mismatched CPU-GPU pairs where one component limits the performance of the other, leading to suboptimal system performance.
+
+6. **Lack of Guidance**: Limited accessible resources exist that provide personalized recommendations based on individual budget and use case requirements.
+
+## Objectives
+
+The **Beginner PC Builder** application aims to:
+
+- Provide an intuitive, user-friendly interface for beginners to input their budget and use case
+- Intelligently recommend compatible CPU and GPU combinations matching user constraints
+- Calculate and display bottleneck analysis for recommended pairings
+- Educate users about hardware specifications and compatibility
+- Reduce decision-making time and increase confidence in hardware selections
+- Enable users to make cost-effective, performance-optimized PC build choices
+
+## Target Users
+
+- First-time PC builders with minimal hardware knowledge
+- Gamers looking to build budget-conscious gaming PCs
+- Content creators seeking balanced CPU-GPU configurations
+- Students and professionals building general-purpose workstations
+- Individuals upgrading from pre-built systems to custom builds
+
+## Project Scope
+
+### In Scope
+- Budget-based CPU and GPU recommendation engine
+- Compatibility verification between components
+- Bottleneck calculation and analysis
+- Performance tier matching algorithms
+- Use case filtering (Gaming, Content Creation, General Computing)
+- Interactive web interface for user input and result display
+- Detailed specification display for recommended components
+
+### Out of Scope (Future Enhancements)
+- Real-time market data integration
+- Machine learning-based recommendations
+- User account and build history management
+- Community reviews and ratings
+- Other component recommendations (RAM, storage, PSU, cooling)
+- Physical e-commerce integration or affiliate purchasing
+
+## Solution Overview
+
+The **Beginner PC Builder** is a web-based application built with **React.js** that utilizes frontend-based problem-solving algorithms to analyze hardware compatibility and recommend optimal CPU-GPU pairings.
+
+### Key Features
+
+1. **Interactive User Input**: Simple form-based interface for budget and use case selection
+2. **Recommendation Algorithm**: JavaScript-based engine that matches user constraints with available components
+3. **Bottleneck Analysis**: Performance ratio calculations to assess CPU-GPU balance
+4. **Compatibility Checking**: Systematic verification of component compatibility
+5. **Results Display**: Comprehensive specification views and comparison options
+6. **Responsive Design**: Mobile-friendly interface using Tailwind CSS
+
+### Technology Stack
+
+- **Frontend Framework**: React.js with Vite
+- **Styling**: Tailwind CSS for responsive design
+- **State Management**: React Hooks for component state
+- **Build Tool**: Vite for fast development and optimized builds
+- **Package Manager**: pnpm for dependency management
+
+## Methodology & Problem-Solving Approach
+
+### Problem-Solving Methods Employed
+
+1. **Algorithmic Decomposition**: Breaking the hardware recommendation problem into discrete steps:
+   - Parse user input
+   - Filter components by budget
+   - Check compatibility constraints
+   - Calculate performance metrics
+   - Rank and sort results
+
+2. **Data Structure Design**: Organizing hardware data efficiently using:
+   - Component objects with specification properties
+   - Compatibility matrices for quick lookup
+   - Performance tier classifications
+   - Price-to-performance indices
+
+3. **Pattern Matching**: Using compatibility rules to identify valid CPU-GPU combinations through:
+   - Socket type matching
+   - Power requirement verification
+   - Performance tier alignment
+   - Market segment compatibility
+
+4. **Optimization Algorithms**: Implementing budget allocation strategies:
+   - Greedy algorithms for budget-constrained selection
+   - Performance ratio optimization
+   - Value proposition calculation
+
+5. **Logic Programming**: Implementing conditional rules for:
+   - Bottleneck detection
+   - Component filtering
+   - Compatibility verification
+
+### Why Python Backend Was Not Necessary for Phase 1
+
+While Python is typically used for data science and backend processing, the current phase of the **Beginner PC Builder** prioritizes:
+
+1. **Frontend-First Approach**: The recommendation logic is primarily data lookup and algorithmic matching, which can be efficiently implemented in JavaScript/React without external processing.
+
+2. **Real-Time Interactivity**: Browser-based calculations provide instant feedback to users without network latency.
+
+3. **Simplicity**: A frontend-only solution reduces infrastructure complexity and hosting requirements.
+
+4. **Prototyping Speed**: React allows rapid iteration and testing of recommendation algorithms.
+
+5. **Scalability for Phase 1**: Current dataset size and user volume don't justify backend overhead.
+
+### Future Python Backend Integration
+
+However, the architecture is designed to integrate Python backend services in future phases for:
+
+- **Advanced Analytics**: Statistical analysis of hardware performance across different scenarios
+- **Machine Learning**: Predictive models for better recommendations based on user behavior and historical data
+- **Data Processing**: Real-time market data ingestion and processing from multiple sources
+- **Complex Calculations**: Computationally intensive simulations and benchmark analysis
+- **API Integration**: Connecting to third-party hardware databases and pricing APIs
+
+## Current Implementation Status
+
+### Completed Features
+✓ User input interface for budget and use case  
+✓ Component database with CPU and GPU specifications  
+✓ Compatibility matching algorithm  
+✓ Bottleneck calculation engine  
+✓ Results display with detailed specifications  
+✓ Responsive web interface  
+✓ Performance tier classification system  
+
+### Current Limitations
+- Limited hardware database (curated subset of popular components)
+- Static pricing data (not real-time)
+- Bottleneck calculations based on performance ratios (not empirical benchmarks)
+- No user persistence or account system
+- No real-time market integration
+
+## Success Criteria
+
+The project is considered successful when:
+
+1. Users can input budget and receive 3-5 relevant, compatible CPU-GPU recommendations
+2. Bottleneck analysis is accurate within ±5% of industry standards
+3. Compatibility recommendations have 100% accuracy
+4. Interface is intuitive enough for beginners (no technical jargon required)
+5. Performance is responsive (<2 second calculation time)
+6. Mobile experience is functional and user-friendly
+
+## Deliverables
+
+1. ✓ Functional web application deployed and accessible
+2. ✓ Source code on GitHub with proper documentation
+3. ✓ User interface with intuitive design
+4. ✓ Working recommendation engine
+5. ✓ Project documentation (README, this statement)
+6. ✓ Technical specifications and architecture documentation
+
+## Timeline & Project History
+
+**Development Period**: November 2025  
+**Current Version**: 1.0 Initial Release  
+**Development Framework**: Builder.io + React.js + Vite  
+
+## Conclusion
+
+The **Beginner PC Builder** successfully addresses the critical need for accessible, intelligent guidance in custom PC building. By leveraging frontend technologies and algorithmic problem-solving, it provides beginners with confidence-building recommendations while maintaining a simple, non-technical user experience. Future iterations will expand functionality and integrate advanced backend capabilities for enhanced analysis and real-time data integration.
+
+---
+
+**Project Status**: Active Development  
+**Last Updated**: November 2025  
+**Team**: CSE-PSPP Contributors

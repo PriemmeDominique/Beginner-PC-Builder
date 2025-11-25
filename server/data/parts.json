@@ -1,0 +1,223 @@
+[
+  {
+    "id": "cpu-1",
+    "name": "Intel Core i3-12100F",
+    "type": "cpu",
+    "price": 8500,
+    "brand": "Intel",
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "LGA1700"
+    }
+  },
+  {
+    "id": "cpu-2",
+    "name": "AMD Ryzen 5 5600X",
+    "type": "cpu",
+    "price": 13600,
+    "brand": "AMD",
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4"
+    }
+  },
+  {
+    "id": "cpu-3",
+    "name": "Intel Core i5-13600K",
+    "type": "cpu",
+    "price": 25500,
+    "brand": "Intel",
+    "specs": {
+      "cores": 14,
+      "threads": 20,
+      "socket": "LGA1700"
+    }
+  },
+  {
+    "id": "cpu-4",
+    "name": "AMD Ryzen 7 7800X3D",
+    "type": "cpu",
+    "price": 34000,
+    "brand": "AMD",
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "AM5"
+    }
+  },
+  {
+    "id": "gpu-1",
+    "name": "AMD Radeon RX 6600",
+    "type": "gpu",
+    "price": 19000,
+    "brand": "AMD",
+    "specs": {
+      "vram": "8GB"
+    }
+  },
+  {
+    "id": "gpu-2",
+    "name": "NVIDIA GeForce RTX 3060",
+    "type": "gpu",
+    "price": 25500,
+    "brand": "NVIDIA",
+    "specs": {
+      "vram": "12GB"
+    }
+  },
+  {
+    "id": "gpu-3",
+    "name": "NVIDIA GeForce RTX 4070",
+    "type": "gpu",
+    "price": 52000,
+    "brand": "NVIDIA",
+    "specs": {
+      "vram": "12GB"
+    }
+  },
+  {
+    "id": "gpu-4",
+    "name": "AMD Radeon RX 7900 XTX",
+    "type": "gpu",
+    "price": 89000,
+    "brand": "AMD",
+    "specs": {
+      "vram": "24GB"
+    }
+  },
+  {
+    "id": "ram-1",
+    "name": "Corsair Vengeance LPX 16GB (2x8GB) DDR4-3200",
+    "type": "ram",
+    "price": 3500,
+    "brand": "Corsair",
+    "specs": {
+      "capacity": "16GB",
+      "speed": "3200MHz",
+      "type": "DDR4"
+    }
+  },
+  {
+    "id": "ram-2",
+    "name": "G.Skill Ripjaws V 32GB (2x16GB) DDR4-3600",
+    "type": "ram",
+    "price": 6500,
+    "brand": "G.Skill",
+    "specs": {
+      "capacity": "32GB",
+      "speed": "3600MHz",
+      "type": "DDR4"
+    }
+  },
+  {
+    "id": "ram-3",
+    "name": "Corsair Vengeance 32GB (2x16GB) DDR5-6000",
+    "type": "ram",
+    "price": 9500,
+    "brand": "Corsair",
+    "specs": {
+      "capacity": "32GB",
+      "speed": "6000MHz",
+      "type": "DDR5"
+    }
+  },
+  {
+    "id": "mobo-1",
+    "name": "Gigabyte B660M DS3H",
+    "type": "motherboard",
+    "price": 9500,
+    "brand": "Gigabyte",
+    "specs": {
+      "socket": "LGA1700",
+      "formFactor": "Micro ATX"
+    }
+  },
+  {
+    "id": "mobo-2",
+    "name": "MSI B550-A PRO",
+    "type": "motherboard",
+    "price": 10500,
+    "brand": "MSI",
+    "specs": {
+      "socket": "AM4",
+      "formFactor": "ATX"
+    }
+  },
+  {
+    "id": "mobo-3",
+    "name": "ASUS TUF GAMING B650-PLUS",
+    "type": "motherboard",
+    "price": 17000,
+    "brand": "ASUS",
+    "specs": {
+      "socket": "AM5",
+      "formFactor": "ATX"
+    }
+  },
+  {
+    "id": "storage-1",
+    "name": "Kingston NV2 1TB M.2",
+    "type": "storage",
+    "price": 5000,
+    "brand": "Kingston",
+    "specs": {
+      "capacity": "1TB",
+      "type": "NVMe SSD"
+    }
+  },
+  {
+    "id": "storage-2",
+    "name": "Samsung 980 PRO 2TB M.2",
+    "type": "storage",
+    "price": 14000,
+    "brand": "Samsung",
+    "specs": {
+      "capacity": "2TB",
+      "type": "NVMe SSD"
+    }
+  },
+  {
+    "id": "psu-1",
+    "name": "Corsair CX650M 650W",
+    "type": "psu",
+    "price": 5500,
+    "brand": "Corsair",
+    "specs": {
+      "wattage": "650W",
+      "efficiency": "80+ Bronze"
+    }
+  },
+  {
+    "id": "psu-2",
+    "name": "Corsair RM850x 850W",
+    "type": "psu",
+    "price": 11500,
+    "brand": "Corsair",
+    "specs": {
+      "wattage": "850W",
+      "efficiency": "80+ Gold"
+    }
+  },
+  {
+    "id": "case-1",
+    "name": "NZXT H5 Flow",
+    "type": "case",
+    "price": 7500,
+    "brand": "NZXT",
+    "specs": {
+      "formFactor": "ATX"
+    }
+  },
+  {
+    "id": "case-2",
+    "name": "Corsair 4000D Airflow",
+    "type": "case",
+    "price": 8500,
+    "brand": "Corsair",
+    "specs": {
+      "formFactor": "ATX"
+    }
+  }
+]
